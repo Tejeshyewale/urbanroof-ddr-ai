@@ -1,0 +1,43 @@
+# ============================================================================
+# DDR AI System — Python Dependencies
+# ============================================================================
+# Install with: pip install -r requirements.txt
+# Python 3.10+ required
+# ============================================================================
+
+# ── PDF Processing ─────────────────────────────────────────────────────────────
+PyMuPDF==1.24.5                  # Primary PDF text + image extractor
+pdfplumber==0.11.2               # Fallback text + table extractor
+
+# ── Image Processing ──────────────────────────────────────────────────────────
+Pillow==10.4.0                   # Image processing and format conversion
+opencv-python-headless==4.10.0.84 # Computer vision (used by Camelot + preprocessing)
+
+# ── Data Validation ───────────────────────────────────────────────────────────
+pydantic==2.8.2                  # Data validation and serialization
+pydantic-settings==2.4.0         # Settings management from .env
+
+# ── NLP / Fuzzy Matching ─────────────────────────────────────────────────────
+rapidfuzz==3.9.7                 # Fast fuzzy string matching for room names
+
+# ── LLM Providers ────────────────────────────────────────────────────────────
+openai==1.40.0                   # OpenAI GPT API client
+anthropic==0.34.0                # Anthropic Claude API client
+
+# ── Report Generation ─────────────────────────────────────────────────────────
+python-docx==1.1.2               # Word document (.docx) generation
+reportlab==4.2.2                 # PDF generation (future use)
+
+# ── Optional: LangChain Integration ──────────────────────────────────────────
+# Uncomment if you want LangChain orchestration:
+# langchain==0.2.14
+# langchain-openai==0.1.22
+# langchain-anthropic==0.1.23
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.2                    # Test framework
+pytest-cov==5.0.0                # Coverage reporting
+pytest-mock==3.14.0              # Mock fixtures
+
+# ── Development ───────────────────────────────────────────────────────────────
+python-dotenv==1.0.1             # .env file loading (used by pydantic-settings)
