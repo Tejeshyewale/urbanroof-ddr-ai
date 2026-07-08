@@ -1,0 +1,21 @@
+{
+  "execution_time_seconds": 136.23,
+  "llm_provider": "openai",
+  "llm_model": "rule-based (no LLM)",
+  "pipeline_version": "1.0.0",
+  "timestamp": "2026-07-08T07:25:08.105982+00:00",
+  "total_areas": 3,
+  "images_used": 14,
+  "images_missing": 0,
+  "conflicts_detected": 13,
+  "warnings": [
+    "Area Positive Findings: No embedded images found.",
+    "Area Thermal Area 1: No embedded images found.",
+    "Detected 13 data conflicts between source files."
+  ],
+  "quality_score": 36.0,
+  "output_files": {
+    "docx": "D:\\ubernroff-assignment\\urbanroof-ddr-ai\\data\\output\\reports\\DDR_20260708_125501.docx",
+    "pdf": "D:\\ubernroff-assignment\\urbanroof-ddr-ai\\data\\output\\reports\\DDR_20260708_125501.pdf"
+  }
+}
