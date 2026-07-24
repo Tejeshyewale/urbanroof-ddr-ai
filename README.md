@@ -1,4 +1,5 @@
-# UrbanRoof DDR AI System
+# UrbanRoof DDR AI System 
+
 
 A production-quality, automated AI pipeline that processes Inspection and Thermal PDFs to generate a professional, client-ready Detailed Diagnostic Report (DDR).
 
@@ -106,3 +107,4 @@ urbanroof-ddr-ai/
 | 7 DDR Sections | `app/generators/docx_writer.py` (Strict 10-section generation) |
 | No Hallucinations | `app/llm/evidence_context.py` + `severity_engine.py` |
 | Generalizable | Regex heuristics look for patterns, not hardcoded sample text. |
+Star the repo !!!
